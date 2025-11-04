@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "BalgosDatabase", "BalgosDatabase\BalgosDatabase.sqlproj", "{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalgosWpf", "BalgosWpf\BalgosWpf.csproj", "{11C4B915-9787-4547-9AE6-9F736D8E3592}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalgosDomain", "BalgosDomain\BalgosDomain.csproj", "{1B025DF6-C53D-45A1-AF1A-D160C8B56634}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalgosFramework", "BalgosFramework\BalgosFramework.csproj", "{FB8EEB5E-A65A-4067-9D5D-5395E04AF122}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalgosYouTubeViewer", "BalgosYouTubeViewer\BalgosYouTubeViewer.csproj", "{744D20D1-C3C4-4A62-8859-A2C6EAFA2372}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19B11BD0-9F53-4669-9D02-ED956ACFA7F8}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{11C4B915-9787-4547-9AE6-9F736D8E3592}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11C4B915-9787-4547-9AE6-9F736D8E3592}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11C4B915-9787-4547-9AE6-9F736D8E3592}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11C4B915-9787-4547-9AE6-9F736D8E3592}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B025DF6-C53D-45A1-AF1A-D160C8B56634}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B025DF6-C53D-45A1-AF1A-D160C8B56634}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B025DF6-C53D-45A1-AF1A-D160C8B56634}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B025DF6-C53D-45A1-AF1A-D160C8B56634}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB8EEB5E-A65A-4067-9D5D-5395E04AF122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB8EEB5E-A65A-4067-9D5D-5395E04AF122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB8EEB5E-A65A-4067-9D5D-5395E04AF122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB8EEB5E-A65A-4067-9D5D-5395E04AF122}.Release|Any CPU.Build.0 = Release|Any CPU
+		{744D20D1-C3C4-4A62-8859-A2C6EAFA2372}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{744D20D1-C3C4-4A62-8859-A2C6EAFA2372}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{744D20D1-C3C4-4A62-8859-A2C6EAFA2372}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{744D20D1-C3C4-4A62-8859-A2C6EAFA2372}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {333F71CB-2AD4-4CF9-95C2-19450A07EC7C}
+	EndGlobalSection
+EndGlobal
